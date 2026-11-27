@@ -1,6 +1,6 @@
 # henry-skills
 
-我自己用的 agent skills，可在 Claude Code / Codex / Gemini CLI 等工具中安装。
+我自己用的 agent skills，可在 Claude Code / Codex / Antigravity CLI 等工具中安装。
 
 ## Skills
 
@@ -24,11 +24,13 @@ codex plugin marketplace add jayhenry/henry-skills
 codex plugin add henry-skills@henry-skills
 ```
 
-**Gemini CLI**
+**Antigravity CLI（agy，Google 官方，Gemini CLI 已弃用）**
 
 ```
-gemini skills install https://github.com/jayhenry/henry-skills.git --path skills/convert-pdf-to-word
+agy plugin install https://github.com/jayhenry/henry-skills
 ```
+
+也可以用 `npx skills@latest add jayhenry/henry-skills -a antigravity`。
 
 **其他 agent（cursor / opencode / windsurf 等）**
 
