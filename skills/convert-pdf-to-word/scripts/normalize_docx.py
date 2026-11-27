@@ -70,7 +70,8 @@ def main():
                     cell.insert(0, cell_properties)
                 cell_width = cell_properties.find(qn(W, "tcW"))
                 if cell_width is None:
-                    cell_width = etree.SubElement(cell_properties, qn(W, "tcW"))
+                    cell_width = etree.Element(qn(W, "tcW"))
+                    cell_properties.insert(0, cell_width)
                 cell_width.set(qn(W, "type"), "dxa")
                 cell_width.set(qn(W, "w"), str(grid_widths[min(index, len(grid_widths) - 1)]))
         normalized_tables += 1
