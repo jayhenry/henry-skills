@@ -1,0 +1,35 @@
+# Local progress & working notes
+progress/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors & IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment & logs
+.env
+.env.*
+*.log
+
+# Temporary & scratch directories
+tmp/
+temp/
+work/
