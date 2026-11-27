@@ -8,6 +8,7 @@
 | --- | --- |
 | [convert-pdf-to-word](skills/convert-pdf-to-word/SKILL.md) | PDF 转可编辑 Word：本地 MinerU 识别（standard 档模型），公式转 Word 原生 OMML，逐页视觉核对，支持 macOS / Windows |
 | [review-helper](skills/review-helper/SKILL.md) | 代码 / PR 结构化 review：修改前后 UML 与 Flowchart 对比、抽象与信息隐藏评估、新增功能零污染检查、线性业务流程、分支判断与过度兜底检查 |
+| [read-code](skills/read-code/SKILL.md) | 通用代码流程梳理：从源码与测试验证调用链，按稳定编号与模块结构增量生成带 Mermaid 流程图、可点击代码索引和最小示例的流程文档 |
 
 ## 安装
 

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Read Code"
+  short_description: "Trace codebase flows and generate structured, evidence-backed flow documentation"

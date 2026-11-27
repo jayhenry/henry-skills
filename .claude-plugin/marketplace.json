@@ -9,7 +9,7 @@
     {
       "name": "henry-skills",
       "source": "./",
-      "description": "Henry's personal agent skills: convert-pdf-to-word, review-helper, and more.",
+      "description": "Henry's personal agent skills: convert-pdf-to-word, review-helper, read-code, and more.",
       "category": "productivity",
       "keywords": [
         "pdf",
@@ -18,6 +18,8 @@
         "ocr",
         "code-review",
         "pr-review",
+        "code-reading",
+        "documentation",
         "skills"
       ]
     }

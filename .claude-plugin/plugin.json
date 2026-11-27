@@ -1,7 +1,7 @@
 {
   "name": "henry-skills",
   "version": "0.1.0",
-  "description": "Henry's personal agent skills: convert-pdf-to-word, review-helper, and more.",
+  "description": "Henry's personal agent skills: convert-pdf-to-word, review-helper, read-code, and more.",
   "author": {
     "name": "Henry",
     "url": "https://github.com/jayhenry"
@@ -15,10 +15,13 @@
     "ocr",
     "code-review",
     "pr-review",
+    "code-reading",
+    "documentation",
     "skills"
   ],
   "skills": [
     "./skills/convert-pdf-to-word",
-    "./skills/review-helper"
+    "./skills/review-helper",
+    "./skills/read-code"
   ]
 }
