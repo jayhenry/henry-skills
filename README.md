@@ -1,0 +1,41 @@
+# henry-skills
+
+我自己用的 agent skills，可在 Claude Code / Codex / Gemini CLI 等工具中安装。
+
+## Skills
+
+| Skill | 说明 |
+| --- | --- |
+| [convert-pdf-to-word](skills/convert-pdf-to-word/SKILL.md) | PDF 转可编辑 Word：本地 MinerU 识别（standard 档模型），公式转 Word 原生 OMML，逐页视觉核对，支持 macOS / Windows |
+
+## 安装
+
+**Claude Code**
+
+```
+claude plugin marketplace add jayhenry/henry-skills
+claude plugin install henry-skills@henry-skills
+```
+
+**Codex**
+
+```
+codex plugin marketplace add jayhenry/henry-skills
+codex plugin add henry-skills@henry-skills
+```
+
+**Gemini CLI**
+
+```
+gemini skills install https://github.com/jayhenry/henry-skills.git --path skills/convert-pdf-to-word
+```
+
+**其他 agent（cursor / opencode / windsurf 等）**
+
+```
+npx skills@latest add jayhenry/henry-skills
+```
+
+## 使用注意
+
+`convert-pdf-to-word` 需要本机安装 `mineru-kit` 和 Python 依赖，并下载 standard 档模型（数 GB）。首次使用请按 [skills/convert-pdf-to-word/references/setup.md](skills/convert-pdf-to-word/references/setup.md) 完成环境准备。

@@ -1,0 +1,23 @@
+{
+  "name": "henry-skills",
+  "owner": {
+    "name": "Henry",
+    "url": "https://github.com/jayhenry"
+  },
+  "description": "Henry's personal agent skills collection.",
+  "plugins": [
+    {
+      "name": "henry-skills",
+      "source": "./",
+      "description": "Henry's personal agent skills: convert-pdf-to-word and more.",
+      "category": "productivity",
+      "keywords": [
+        "pdf",
+        "word",
+        "docx",
+        "ocr",
+        "skills"
+      ]
+    }
+  ]
+}

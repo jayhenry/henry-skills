@@ -1,0 +1,21 @@
+{
+  "name": "henry-skills",
+  "version": "0.1.0",
+  "description": "Henry's personal agent skills: convert-pdf-to-word (PDF to editable Word with native equations, macOS/Windows) and more.",
+  "author": {
+    "name": "Henry",
+    "url": "https://github.com/jayhenry"
+  },
+  "repository": "https://github.com/jayhenry/henry-skills",
+  "license": "MIT",
+  "keywords": [
+    "pdf",
+    "word",
+    "docx",
+    "ocr",
+    "skills"
+  ],
+  "skills": [
+    "./skills/convert-pdf-to-word"
+  ]
+}
