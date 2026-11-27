@@ -1,0 +1,3 @@
+interface:
+  display_name: "Convert Claude Code Session"
+  short_description: "Export Claude Code sessions as readable Markdown"
