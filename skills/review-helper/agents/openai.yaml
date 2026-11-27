@@ -1,0 +1,3 @@
+interface:
+  display_name: "Review Helper"
+  short_description: "Structured PR & code review covering UML, flowcharts, architecture, and core logic"

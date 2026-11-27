@@ -9,13 +9,15 @@
     {
       "name": "henry-skills",
       "source": "./",
-      "description": "Henry's personal agent skills: convert-pdf-to-word and more.",
+      "description": "Henry's personal agent skills: convert-pdf-to-word, review-helper, and more.",
       "category": "productivity",
       "keywords": [
         "pdf",
         "word",
         "docx",
         "ocr",
+        "code-review",
+        "pr-review",
         "skills"
       ]
     }
