@@ -1,5 +1,5 @@
 ---
-name: convert-pdf-to-word
+name: pdf-to-word-wang
 description: Convert PDF files to Word DOCX, including scanned Chinese worksheets, mathematics, formulas, tables, and diagrams. Use for PDF 转 Word、PDF 转 DOCX、可编辑文字、可编辑公式、图片版 Word, or requests to make a PDF editable. Default to editable text with native Word equations; create page-image DOCX only when the user explicitly requests an image-based version.
 ---
 
