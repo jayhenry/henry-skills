@@ -37,6 +37,16 @@ After Pandoc and `normalize_docx.py`:
 4. Render or open once and inspect available pages for clipping, overflow, near-blank pages, broken tables, missing fonts, and formula layout problems.
 5. State any render-page limit or unchecked source-page range. Do not claim exhaustive visual QA from a partial review.
 
+## Handout-version gates
+
+- Use the reviewed editable Markdown as the content source. The level-1 module sequence is exactly 知识要点 → 经典例题 → 练习巩固, with no extra module.
+- Reconcile every source example, exercise, table, and instructional diagram with the recomposed handout. Summarize only the knowledge-points module; do not silently drop or invent questions.
+- Confirm the final classic example is `智者挑战·例题N`, its number continues the preceding sequence, and earlier example/practice numbers remain continuous.
+- Chinese body text is Microsoft YaHei 12 pt (小四); Latin letters and numbers are Times New Roman 12 pt. Native OMML equations remain editable.
+- Inspect rendered pages: knowledge points fit exactly one page; no classic-example or practice page contains more than two questions; question headings have 96 pt space before them between questions (12 pt for the first question after a module heading) and 24 pt after them, producing a clearly visible gap; no pair overflows badly.
+- The selected background appears on every page, behind rather than covering text. Check all sections, including first/even-page variants when enabled.
+- A page break or structural validator alone does not prove one-page knowledge points, readable spacing, correct font substitution, or background placement.
+
 ## Image-version gates
 
 - The user explicitly requested an image-based document.
