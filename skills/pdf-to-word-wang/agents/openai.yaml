@@ -1,0 +1,3 @@
+interface:
+  display_name: "Convert PDF to Word"
+  short_description: "PDF to editable DOCX with native Word equations"
